@@ -1,6 +1,6 @@
-Welcome to the impacta-draw-i-collaborative wiki!
+ 
 
-### **Aviso**
+### **Quem pode participar ?**
 Para participar desse projeto ativamente, você precisa ser aluno do curso do 5º semestre de sistemas de informação da Impacta da disciplina de Sistemas Cooperativos. 
 
 ***
