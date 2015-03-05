@@ -1,6 +1,7 @@
  
 
-### **Quem pode participar ?**
+**Quem pode participar do projeto ?**
+
 Para participar desse projeto ativamente, você precisa ser aluno do curso do 5º semestre de sistemas de informação da Impacta da disciplina de Sistemas Cooperativos. 
 
 ***
