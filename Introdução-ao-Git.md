@@ -5,5 +5,7 @@ https://www.youtube.com/watch?v=UMhskLXJuq4
 https://www.youtube.com/watch?v=rei_BCQvk3U
 
 comandos do git remoto
+
 pull "puxe" efetua download das alterações do repositório
+
 push "empurre" efetua upload das alterações no repositório
