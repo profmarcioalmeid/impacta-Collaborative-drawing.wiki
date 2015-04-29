@@ -4,5 +4,5 @@
 4. Criando projeto git no netbeans http://youtu.be/zgdY6mmfy5c
 5. Realizando commit no repositório local e repositório remoto https://youtu.be/cAP0VZDPOxs
 6. Realizando checkout de alterações no repositório remoto https://youtu.be/aYCJx6MGPHw
-7-Realizando commit no repositório local e repositório remoto de novos arquivos https://youtu.be/Ag-CSLly0XY
-8-Realizando checkout de projeto existente netbeans https://youtu.be/-W1pZ9gufHU
+7. Realizando commit no repositório local e repositório remoto de novos arquivos https://youtu.be/Ag-CSLly0XY
+8. Realizando checkout de projeto existente netbeans https://youtu.be/-W1pZ9gufHU
