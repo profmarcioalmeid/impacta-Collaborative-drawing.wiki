@@ -1,1 +1,0 @@
-[Para ver a demonstração do uso do Java e Python "Clique aqui!"](https://youtu.be/5vQiURnLgJ8)
